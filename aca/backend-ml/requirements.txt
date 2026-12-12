@@ -5,4 +5,4 @@ uvicorn==0.15.0
 image==1.5.33
 tensorflow-cpu==2.7.0
 wget
-urllib3==1.26.6
+urllib3==2.8.0
